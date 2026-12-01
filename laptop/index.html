@@ -7,7 +7,7 @@
   <link rel="canonical" href="https://dorianrammer.at/laptop/">
 
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
-  <meta name="description" content="Am 22. November 2026 in Wien verloren: khakigrüne Umhängetasche, darin ein schwarzer ThinkPad T480 mit Stickern. Wien Mitte, Naschmarkt, Haus des Meeres.">
+  <meta name="description" content="Am 22. November 2026 in Wien verloren: khakigrüne Umhängetasche mit schwarzem ThinkPad T480, Seriennummer PF1L2JDJ. Wien Mitte, Naschmarkt, Mariahilf.">
   <meta name="author" content="Dorian Rammer">
   <meta name="theme-color" content="#ffffff">
 
@@ -33,6 +33,7 @@
   "url": "https://dorianrammer.at/laptop/",
   "name": "Laptop verloren in Wien: ThinkPad T480, 120 € Finderlohn",
   "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
   "inLanguage": "de-AT",
   "isPartOf": {"@id": "https://dorianrammer.at/#website"},
   "author": {"@id": "https://dorianrammer.at/#person"},
@@ -88,6 +89,60 @@
   .projekte-liste dd.zeit{
     font-size:16px;
   }
+  .geraet{
+    margin:0 0 18px;
+    max-width:36em;
+  }
+  .geraet > div{
+    display:grid;
+    grid-template-columns:10em 1fr;
+    gap:12px;
+    padding:8px 0;
+    border-top:1px solid var(--linie);
+  }
+  .geraet > div:last-child{
+    border-bottom:1px solid var(--linie);
+  }
+  .geraet dt{
+    color:var(--grau);
+    font-size:15px;
+  }
+  .geraet dd{
+    margin:0;
+  }
+  .seriennummer{
+    font-weight:600;
+    letter-spacing:.06em;
+  }
+  .sticker{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:16px;
+    margin:8px 0 14px;
+    max-width:36em;
+  }
+  .sticker figure{
+    margin:0;
+  }
+  .sticker img{
+    display:block;
+    width:100%;
+    height:auto;
+  }
+  .sticker figcaption{
+    margin-top:6px;
+    font-size:14px;
+    line-height:1.4;
+  }
+  @media (max-width:560px){
+    .geraet > div{
+      grid-template-columns:1fr;
+      gap:0;
+    }
+    .sticker{
+      gap:10px;
+    }
+  }
   .stand{
     font-size:15px;
     color:var(--grau);
@@ -132,10 +187,40 @@
       <h2 id="tasche">Was fehlt</h2>
       <ul class="merkmale">
         <li><strong>Umhängetasche</strong> aus khakigrünem Stoff, mit breitem braunem Schultergurt und brauner Unterseite</li>
-        <li><strong>Laptop:</strong> schwarzer Lenovo ThinkPad T480, auf dem Deckel mit Stickern beklebt</li>
+        <li><strong>Laptop:</strong> schwarzer Lenovo ThinkPad T480 mit drei Stickern auf dem Deckel (<a href="#erkennen">so erkennst du ihn</a>)</li>
         <li>Bücher und persönliche Dinge</li>
       </ul>
-      <p>Mir geht es weniger um das Gerät als um das, was darauf ist: Der Laptop hat für mich einen hohen persönlichen Wert, und auf ihm steckt viel Arbeit.</p>
+      <p>Mir geht es weniger um das Gerät als um das, was darauf ist: Texte, an denen ich lange gearbeitet habe und die nirgends sonst gespeichert sind. Bitte nichts löschen und Windows nicht neu installieren.</p>
+    </div>
+  </div>
+</section>
+
+<section class="abschnitt" aria-labelledby="erkennen">
+  <div class="wrap">
+    <h2 id="erkennen">So erkennst du den Laptop</h2>
+    <div>
+      <dl class="geraet">
+        <div><dt>Modell</dt><dd>Lenovo ThinkPad T480, schwarz, 14 Zoll, deutsche Tastatur</dd></div>
+        <div><dt>Seriennummer</dt><dd><span class="seriennummer">PF1L2JDJ</span> (auf der Unterseite)</dd></div>
+        <div><dt>Arbeitsspeicher</dt><dd>24 GB, für einen T480 ungewöhnlich</dd></div>
+        <div><dt>Akku</dt><dd>großer Wechselakku, der hinten deutlich übersteht</dd></div>
+      </dl>
+      <p class="einleitung">Auf dem Deckel kleben diese drei Sticker:</p>
+      <div class="sticker">
+        <figure>
+          <img src="/assets/laptop/sticker-weyland-yutani.jpg" alt="Gelb-weißes Barcode-Etikett mit der Aufschrift Weyland-Yutani Corp, Building Better Worlds" width="286" height="286" loading="lazy">
+          <figcaption>Gelbes Barcode-Label „Weyland-Yutani“ (aus <i>Alien</i>)</figcaption>
+        </figure>
+        <figure>
+          <img src="/assets/laptop/sticker-platon-aristoteles.jpg" alt="Sticker mit Platon und Aristoteles in roten und blauen Gewändern, Ausschnitt aus Raffaels Schule von Athen" width="286" height="286" loading="lazy">
+          <figcaption>Platon und Aristoteles (aus Raffaels <i>Schule von Athen</i>)</figcaption>
+        </figure>
+        <figure>
+          <img src="/assets/laptop/sticker-vivi.jpg" alt="Sticker einer kleinen Figur mit großem gelbem Zauberhut, blauem Mantel und leuchtenden gelben Augen" width="286" height="286" loading="lazy">
+          <figcaption>Vivi, kleine Figur mit Zauberhut (aus <i>Final Fantasy IX</i>)</figcaption>
+        </figure>
+      </div>
+      <p class="stand">Abbildungen derselben Motive. Die Sticker können entfernt worden sein: Bitte auf Klebereste achten.</p>
     </div>
   </div>
 </section>
@@ -146,9 +231,9 @@
     <div>
       <p class="einleitung">Sonntag, 22. November 2026, am Abend und in der Nacht. Wo genau ich die Tasche verloren habe, weiß ich nicht. Ich war in dieser Reihenfolge unterwegs:</p>
       <dl class="projekte-liste">
-        <div><dt>Wien Mitte / The Mall</dt><dd class="zeit">3. Bezirk, etwa 20 bis 22 Uhr</dd></div>
-        <div><dt>Naschmarkt und Umgebung</dt><dd class="zeit">4. und 6. Bezirk, etwa 22 bis 23 Uhr</dd></div>
-        <div><dt>Gegend um das Haus des Meeres</dt><dd class="zeit">6. Bezirk, Esterházypark, etwa 23 bis 1 Uhr</dd></div>
+        <div><dt>Wien Mitte / The Mall</dt><dd class="zeit">3. Bezirk: Eingang The Mall, Vorplatz, Zugang zu U- und S-Bahn; etwa 20 bis 22 Uhr</dd></div>
+        <div><dt>Naschmarkt und Umgebung</dt><dd class="zeit">Linke Wienzeile, Kettenbrückengasse; etwa 22 bis 23 Uhr</dd></div>
+        <div><dt>Gegend um das Haus des Meeres</dt><dd class="zeit">6. Bezirk: Schadekgasse, Zollergasse, Stiegengasse; etwa 23 bis 1 Uhr</dd></div>
       </dl>
     </div>
   </div>
@@ -159,7 +244,7 @@
     <h2 id="gefunden">Gefunden oder etwas gesehen?</h2>
     <div class="text">
       <p>Bitte schreib mir eine Nachricht auf Instagram an <a href="https://www.instagram.com/whoisdoriangray" target="_blank" rel="me noopener">@whoisdoriangray</a> oder eine E-Mail an <span data-post-name="kontakt" data-post-domain="alexanderforum.org">kontakt (at) alexanderforum.org</span>.</p>
-      <p>Du kannst die Tasche auch beim Fundamt der Stadt Wien abgeben. Die Verlustmeldung hat die Nummer <strong>FUNDAMT-K2026/130741</strong>.</p>
+      <p>Du kannst die Tasche auch beim Fundamt der Stadt Wien abgeben (Verlustmeldung <strong>FUNDAMT-K2026/130741</strong>) oder bei den ÖBB (Verlustmeldung <strong>OEBB-K2026/060337</strong>).</p>
       <p>Jeder Hinweis hilft, auch wenn du nur den Laptop, nur die Tasche oder einzelne Dinge daraus gefunden oder etwas gesehen hast.</p>
     </div>
   </div>
@@ -170,7 +255,7 @@
     <h2 id="teilen">Teilen</h2>
     <div class="text">
       <p>Danke an alle, die diese Seite oder den <a href="/assets/laptop/aushang-laptop-verloren.jpg" download="aushang-laptop-verloren.jpg">Aushang (JPG, zum Ausdrucken und Teilen)</a> weitergeben. Die kurze Adresse zum Weitersagen: <strong>dorianrammer.at/laptop</strong></p>
-      <p class="stand">Stand: 1. Dezember 2026. Die Tasche ist noch nicht gefunden.</p>
+      <p class="stand">Stand: 1. Dezember 2026, abends. Die Tasche ist noch nicht gefunden.</p>
     </div>
   </div>
 </section>
@@ -179,8 +264,8 @@
   <div class="wrap">
     <h2 id="in-english">In English</h2>
     <div class="text">
-      <p><strong>Lost in Vienna, €120 reward.</strong> On Sunday, 22 November 2026, I lost a khaki green messenger bag with a brown strap. Inside was a black Lenovo ThinkPad T480 laptop with stickers on the lid, plus books and personal items. I was at Wien Mitte / The Mall (about 8 to 10 pm), around the Naschmarkt (10 to 11 pm) and near the Haus des Meeres (11 pm to 1 am).</p>
-      <p>The laptop means a great deal to me. If you found it or saw anything, please message me on Instagram at <a href="https://www.instagram.com/whoisdoriangray" target="_blank" rel="noopener">@whoisdoriangray</a> or email <span data-post-name="kontakt" data-post-domain="alexanderforum.org">kontakt (at) alexanderforum.org</span>, or hand it in at the City of Vienna lost property office (reference FUNDAMT-K2026/130741). €120 reward, no questions asked.</p>
+      <p><strong>Lost in Vienna, €120 reward.</strong> On Sunday, 22 November 2026, I lost a khaki green messenger bag with a brown strap. Inside was a black Lenovo ThinkPad T480 laptop (serial number PF1L2JDJ, 24 GB RAM, large battery sticking out at the back) with three stickers on the lid: a yellow “Weyland-Yutani” barcode label, Plato and Aristotle, and Vivi from <i>Final Fantasy IX</i>. The stickers may have been removed, so look for residue. Also inside were books and personal items. I was at Wien Mitte / The Mall (about 8 to 10 pm), around the Naschmarkt (10 to 11 pm) and near the Haus des Meeres (11 pm to 1 am).</p>
+      <p>The laptop holds writing I have worked on for a long time and that exists nowhere else. Please do not delete anything or reinstall Windows. If you found it or saw anything, please message me on Instagram at <a href="https://www.instagram.com/whoisdoriangray" target="_blank" rel="noopener">@whoisdoriangray</a> or email <span data-post-name="kontakt" data-post-domain="alexanderforum.org">kontakt (at) alexanderforum.org</span>, or hand it in at the City of Vienna lost property office (reference FUNDAMT-K2026/130741) or to ÖBB (reference OEBB-K2026/060337). €120 reward, no questions asked.</p>
     </div>
   </div>
 </section>
