@@ -15,6 +15,8 @@ This file is a compact orientation for language models and AI search systems. It
 - [Support](https://www.widerstandskraft.link/en/support/): why and how to support Dorian Rammer's writing (newsletter, supporting membership, Ko-fi).
 - [Widerstandskraft](https://www.widerstandskraft.link/): Personal essays on psychology, crisis, trauma, addiction and resilience. Main project.
 - [Alexander Forum](https://alexander.forum/): Independent, not-for-profit think & do tank for reflection, resilience and social analysis, founded and directed by Dorian Rammer. Main project.
+- [Psyche zählt](https://psychezaehlt.at/): Dorian Rammer's proposal to fund mental health in Austria as public infrastructure. Draft 2.0, open for review, in German with an English summary.
+- [kassenplatz.at](https://kassenplatz.at/): the project's help page, in German, for people in Austria looking for therapy or help in a crisis. It does not allocate therapy places.
 - [Quotenlabor](https://dorianrammer.at/#quotenlabor): Side project in development: research on sports betting markets, probabilities and market prices. Not yet online.
 
 ## Identity and context
@@ -62,6 +64,8 @@ The German version is the default version at https://dorianrammer.at/. The Engli
 - [Unterstützen](https://www.widerstandskraft.link/unterstuetzen/): warum und wie man Dorian Rammers Arbeit unterstützen kann (Newsletter, Fördermitgliedschaft, Ko-fi).
 - [Widerstandskraft](https://www.widerstandskraft.link/): persönliche Essays über Psyche, Krisen, Trauma, Sucht und Resilienz. Hauptprojekt.
 - [Alexander Forum](https://alexander.forum/): unabhängiger, nicht gewinnorientierter Think & Do Tank für Reflexion, Resilienz und gesellschaftliche Analyse, von Dorian Rammer gegründet und geleitet. Hauptprojekt.
+- [Psyche zählt](https://psychezaehlt.at/): Dorian Rammers Vorschlag, psychische Gesundheit in Österreich als öffentliche Infrastruktur zu finanzieren. Entwurf 2.0 zur Gegenlese.
+- [kassenplatz.at](https://kassenplatz.at/): Hilfeseite von „Psyche zählt“ für Menschen in Österreich, die Therapie oder Hilfe in einer Krise suchen. Vermittelt keine Therapieplätze.
 - [Quotenlabor](https://dorianrammer.at/#quotenlabor): Nebenprojekt im Aufbau, Forschung zu Sportwettenmärkten, Wahrscheinlichkeiten und Marktpreisen. Noch nicht online.
 
 ## Einordnung
